@@ -1,0 +1,8 @@
+# analysis, toy model and tests (CPU)
+numpy
+scipy
+pandas
+matplotlib
+pytest
+# training and evaluation (Kaggle GPU notebooks install these themselves)
+# trl peft vllm datasets math-verify

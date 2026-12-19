@@ -1,0 +1,26 @@
+{
+  "train_mean_acc": 0.4959375,
+  "train_share_k0": 0.102,
+  "train_share_kK": 0.069,
+  "signal_by_G": [
+    {
+      "G": 4,
+      "share_no_signal": 0.46688461538461534,
+      "share_useful": 0.5331153846153847
+    },
+    {
+      "G": 8,
+      "share_no_signal": 0.29325920745920747,
+      "share_useful": 0.7067407925407925
+    },
+    {
+      "G": 16,
+      "share_no_signal": 0.171,
+      "share_useful": 0.829
+    }
+  ],
+  "test_greedy_acc": 0.4988627748294162,
+  "test_sampled_acc": 0.3633434420015163,
+  "train_truncated": 0.07325,
+  "test_greedy_truncated": 0.052312357846853674
+}

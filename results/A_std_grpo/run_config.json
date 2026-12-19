@@ -1,0 +1,17 @@
+{
+  "RUN": "A_std_grpo",
+  "scale": true,
+  "loss": "grpo",
+  "lr": 5e-05,
+  "G": 8,
+  "BETA": 0,
+  "MAX_STEPS": 200,
+  "PROMPTS_PER_STEP": 8,
+  "TEMPERATURE": 1,
+  "MAX_TOKENS": 512,
+  "LORA_R": 16,
+  "SEED": 1234,
+  "trl": "1.20.0",
+  "version_options": {"loss_type": "grpo", "scale_rewards": "group"},
+  "n_train": 834
+}
